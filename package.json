@@ -8,11 +8,11 @@
         "test": "vitest run"
     },
     "devDependencies": {
-        "base-volta-off-of-nwjs": "^1.0.5",
-        "nw": "^0.86.0-3",
-        "puppeteer": "^22.6.4",
-        "selenium-webdriver": "^4.19.0",
-        "vitest": "^1.5.0"
+        "base-volta-off-of-nwjs": "^2.0.0",
+        "nw": "^0.123.0",
+        "puppeteer": "^26.3.0",
+        "selenium-webdriver": "^4.55.0",
+        "vitest": "^5.1.2"
     },
     "volta": {
         "node": "21.1.0"
